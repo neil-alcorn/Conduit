@@ -10,4 +10,5 @@ node_modules/
 dist/
 .refs/
 bin/conduit
+.conduit/config.yaml
 *.log

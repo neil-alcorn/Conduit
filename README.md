@@ -28,8 +28,8 @@ Conduit gives every developer and agent a consistent, auditable way to move soft
 Canonical install is documented in **[docs/onboarding/install.md](docs/onboarding/install.md)** — that page is the single source of truth. Quick version:
 
 ```bash
-git clone <your-conduit-remote> "$HOME/Repos/conduit"
-cd "$HOME/Repos/conduit" && ./scripts/install-conduit.sh
+git clone https://github.com/neil-alcorn/Conduit "$HOME/Repos/Conduit"
+cd "$HOME/Repos/Conduit" && ./scripts/install-conduit.sh
 ```
 
 The script writes `~/.claude/bin/conduit` and adds a managed block to `~/.claude/CLAUDE.md` so Claude Code can reach Conduit from any repo. `conduit context` also syncs bundled `conduit-*` skills into detected Claude and Codex skill homes. For Windows-native PowerShell, `-InPlace` semantics, registry setup, and troubleshooting, see [docs/onboarding/install.md](docs/onboarding/install.md).
@@ -55,7 +55,6 @@ Full Conduit tour (convoys, stages, gates): [docs/getting-started.md](docs/getti
 
 | Doc | What it covers |
 |---|---|
-| [docs/current-state.md](docs/current-state.md) | What's shipped, what's in flight, what's next |
 | [docs/getting-started.md](docs/getting-started.md) | Full setup and convoy reference |
 | [docs/roadmap.md](docs/roadmap.md) | Phase plan, module backlog, gap register |
 | [standards/tool-use.md](standards/tool-use.md) | Which tool to use for every job — model selection, worktrees, WIP limits |
@@ -84,7 +83,7 @@ At each stage, a **Directive** file tells the agent exactly what to do. At each 
 
 ```
 conduit/
-  install.md              ← Run this to set up a new machine
+  docs/onboarding/install.md  ← Read this to set up a new machine
   directives/             ← Stage-by-stage agent instructions (by work type)
   standards/              ← Engineering patterns loaded during implementation
   convoys/

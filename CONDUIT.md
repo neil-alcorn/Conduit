@@ -39,7 +39,7 @@ context_freshness:
   max_commits_since_update: 5
   max_days_since_update: 14
   on_stale: warn
-  context_md_owner: "neil"
+  context_md_owner: "maintainer"
   last_context_update: "2026-06-15"
 ```
 

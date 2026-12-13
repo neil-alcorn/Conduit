@@ -1,0 +1,17 @@
+# ── CONDUIT MANAGED FILE ────────────────────────────────────────────
+# file:        .conduit/config.yaml.example
+# description: Example local developer configuration. The installer copies it to
+#              .conduit/config.yaml (gitignored) and fills in your name and email.
+# owner:       BOTH
+# update:      Manual when cli/src/internal/config.ts reads new fields.
+# schema:      none
+# last_update: 2026-12-13
+# ─────────────────────────────────────────────────────────────────────
+developer:
+  name: "Your Name"
+  email: "you@example.com"
+# Optional remote registry the skill, rules and learn commands sync to.
+# Leave it commented out to run Conduit fully locally.
+# registry:
+#   api_url: "https://registry.example.com"
+#   api_key: "YOUR_API_KEY"
