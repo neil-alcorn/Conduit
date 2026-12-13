@@ -163,7 +163,7 @@ if [ "$SKIP_REGISTRY" -eq 0 ]; then
   # Resolve registry URL: explicit env/arg wins, else read from config.yaml.
   REGISTRY_URL="${CONDUIT_REGISTRY_URL:-}"
   if [ -z "$REGISTRY_URL" ] && [ -f "$CONFIG_FILE" ]; then
-    PARSED_URL="$(grep -E '^\s*api_url\s*:' "$CONFIG_FILE" | head -1 | sed -e 's/^\s*api_url\s*:\s*//' -e "s/[\"']//g" -e 's/[[:space:]]*$//')"
+    PARSED_URL="$(grep -E '^\s*api_url\s*:' "$CONFIG_FILE" | head -1 | sed -e 's/^\s*api_url\s*:\s*//' -e "s/[\"']//g" -e 's/[[:space:]]*$//' || true)"
     if printf '%s' "${PARSED_URL:-}" | grep -qE '^https?://'; then
       REGISTRY_URL="$PARSED_URL"
     fi
