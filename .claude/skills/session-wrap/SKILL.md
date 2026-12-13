@@ -8,7 +8,7 @@ allowed-tools: Bash, Read, Glob, Grep
 # CONDUIT MANAGED FILE
 # file:        .claude/skills/session-wrap/SKILL.md
 # description: Wrap up a Conduit work session by saving a complete handoff, committing repo state, and producing a carry-over prompt.
-# owner:       nalco
+# owner:       BOTH
 # update:      Manual
 # schema:      none
 # last_update: 2026-06-21

@@ -15,28 +15,29 @@
 
 Conduit is an operating system for AI-assisted software delivery. This page is the canonical entry point — any onboarding doc, wiki page, or chat post that asks a new developer to install Conduit should link here and **not** copy the command.
 
-**The whole install is 3 steps**: clone, run the installer, and (optionally) configure a registry. Works the same on Windows and macOS.
+**The whole install is 3 steps**: clone, run the installer, and (optionally) configure a registry. Works the same on Windows, macOS and Linux.
 
 ## Prerequisites
 
 - **Node.js 20 or newer** (`node --version` must report `v20.*` or higher — older versions are rejected by the installer)
 - **Git** (any recent version; Git Bash on Windows is sufficient)
-- **Read access to your Conduit remote** (`<your-conduit-remote>`)
+- **Network access to GitHub** to clone `https://github.com/neil-alcorn/Conduit`
+- **A git identity** (`git config --global user.name` and `user.email`). Conduit commits your convoy records, and commits fail without one.
 
 ## Step 1 + 2 — clone and run the installer
 
 ### macOS / Linux / Git Bash on Windows
 
 ```bash
-git clone <your-conduit-remote> "$HOME/Repos/conduit"
-cd "$HOME/Repos/conduit" && ./scripts/install-conduit.sh
+git clone https://github.com/neil-alcorn/Conduit "$HOME/Repos/Conduit"
+cd "$HOME/Repos/Conduit" && ./scripts/install-conduit.sh
 ```
 
 ### Native Windows PowerShell
 
 ```powershell
-git clone <your-conduit-remote> "$env:USERPROFILE\Repos\conduit"
-& "$env:USERPROFILE\Repos\conduit\scripts\install-conduit.cmd"
+git clone https://github.com/neil-alcorn/Conduit "$env:USERPROFILE\Repos\Conduit"
+& "$env:USERPROFILE\Repos\Conduit\scripts\install-conduit.cmd"
 ```
 
 > `install-conduit.cmd` is a self-contained wrapper — it invokes the PowerShell installer with `-ExecutionPolicy Bypass` itself, so there is no policy flag to remember (a bare `.\scripts\install-conduit.ps1` is blocked by default execution policy). Double-clicking the file in Explorer works too.
@@ -119,7 +120,7 @@ You do **not** need to manually update Conduit day-to-day. Two mechanisms keep a
 To force an update right now:
 
 ```bash
-cd "$HOME/Repos/conduit" && git pull --ff-only && npm run build
+cd "$HOME/Repos/Conduit" && git pull --ff-only && npm run build
 ```
 
 ## Troubleshooting

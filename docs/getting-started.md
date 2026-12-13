@@ -39,14 +39,14 @@ The canonical install guide lives at [docs/onboarding/install.md](onboarding/ins
 
 ### Windows (PowerShell)
 ```powershell
-git clone <your-conduit-remote> "$env:USERPROFILE\Repos\conduit"
-powershell -ExecutionPolicy Bypass -File "$env:USERPROFILE\Repos\conduit\scripts\install-conduit.ps1"
+git clone https://github.com/neil-alcorn/Conduit "$env:USERPROFILE\Repos\Conduit"
+powershell -ExecutionPolicy Bypass -File "$env:USERPROFILE\Repos\Conduit\scripts\install-conduit.ps1"
 ```
 
 ### Mac/Linux/Git Bash
 ```bash
-git clone <your-conduit-remote> "$HOME/Repos/conduit"
-cd "$HOME/Repos/conduit" && ./scripts/install-conduit.sh
+git clone https://github.com/neil-alcorn/Conduit "$HOME/Repos/Conduit"
+cd "$HOME/Repos/Conduit" && ./scripts/install-conduit.sh
 ```
 
 The install script builds the CLI, seeds your `.conduit/config.yaml`, wires the `~/.claude/bin/conduit` shim, and registers the checkout as your central conduit repo. Optionally, configure a registry backend — see [the optional registry setup in the install guide](onboarding/install.md#step-3--optional-registry).
@@ -72,7 +72,7 @@ This build ships with the work-tracker integration as a placeholder — `conduit
 **The fast path:** Clone the repo, open Claude Code, say "Run install.md" — Claude handles everything below automatically.
 
 ```bash
-git clone <your-conduit-remote> "%USERPROFILE%\Repos\conduit"
+git clone https://github.com/neil-alcorn/Conduit "%USERPROFILE%\Repos\Conduit"
 # Open Claude Code in that directory, then tell Claude:
 # "Run install.md"
 ```
@@ -86,7 +86,7 @@ Claude will ask for your name, email, and which project you're working in — th
 ### 1. Clone the conduit repo
 
 ```bash
-git clone <your-conduit-remote> "$HOME/Repos/conduit"
+git clone https://github.com/neil-alcorn/Conduit "$HOME/Repos/Conduit"
 ```
 
 ### 2. Fill in your config
